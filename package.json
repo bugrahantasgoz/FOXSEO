@@ -121,7 +121,7 @@
     "jose": "^6.0.12",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.542.0",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "postgres": "^3.4.9",
     "posthog-js": "^1.395.0",
     "posthog-node": "^5.38.6",
